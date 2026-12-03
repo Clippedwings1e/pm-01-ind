@@ -230,7 +230,7 @@ input.is-valid { border-color: var(--success); }
 .alert-danger { background: #FEF2F2; color: #991B1B; border: 1px solid #FECACA; }
 .alert-success { background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0; }
 
-/* Сетка личного кабинета */
+/* Сетка лк */
 .dashboard-grid {
     display: grid;
     grid-template-columns: 360px 1fr;
@@ -310,7 +310,7 @@ th {
     gap: 10px;
 }
 
-/* Адаптив под планшеты и смартфон 390x844 px */
+/* под планшеты и смартфон */
 @media (max-width: 860px) {
     .auth-wrapper, .dashboard-grid {
         grid-template-columns: 1fr;
@@ -328,7 +328,7 @@ th {
     .toast { left: 12px; right: 12px; bottom: 14px; }
 }
 
-/* === МОДУЛЬ 3: Микроанимации и улучшенный UX === */
+/* МОДУЛЬ 3*/
 .card, .btn, input, select, tr {
     transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
 }

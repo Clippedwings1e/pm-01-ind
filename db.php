@@ -4,7 +4,7 @@ session_start();
 $host = 'localhost';
 $dbname = 'classbook_db';
 $username = 'root';
-$password = ''; // Для OpenServer поставь '', если не менял настройки
+$password = ''; 
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $username, $password, [
